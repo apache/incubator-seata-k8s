@@ -21,7 +21,7 @@
 
 ## 项目概述
 
-seata-k8s 是一个用于在 Kubernetes 上部署和管理 [Apache Seata](https://github.com/seata/seata) 分布式事务服务器的 Kubernetes Operator。它提供了一种简化的方式来在 Kubernetes 上部署 Seata Server 集群，并支持自动扩缩容、持久化存储管理和运维简化。
+seata-k8s 是一个用于在 Kubernetes 上部署和管理 [Apache Seata（孵化中）](https://seata.apache.org/) 分布式事务服务器的 Kubernetes Operator。它提供了一种简化的方式来在 Kubernetes 上部署 Seata Server 集群，并支持自动扩缩容、持久化存储管理和运维简化。详见[孵化声明](DISCLAIMER)。
 
 ## 主要特性
 

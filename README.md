@@ -24,7 +24,7 @@
 
 ## Overview
 
-seata-k8s is a Kubernetes operator for deploying and managing [Apache Seata](https://github.com/seata/seata) distributed transaction servers. It provides a streamlined way to deploy Seata Server clusters on Kubernetes with automatic scaling, persistence management, and operational simplicity.
+seata-k8s is a Kubernetes operator for deploying and managing [Apache Seata (incubating)](https://seata.apache.org/) distributed transaction servers. It provides a streamlined way to deploy Seata Server clusters on Kubernetes with automatic scaling, persistence management, and operational simplicity. See the [incubation disclaimer](DISCLAIMER).
 
 ## Features
 
