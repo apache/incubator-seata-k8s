@@ -184,7 +184,7 @@ PLATFORMS ?= linux/arm64,linux/amd64,linux/s390x,linux/ppc64le
 ### 自动安装的工具
 
 - ✅ kustomize (v4.2.0)
-- ✅ controller-gen (v0.13.0)
+- ✅ controller-gen (v0.19.0)
 - ✅ envtest
 - ✅ operator-sdk (v1.32.0)
 - ✅ opm
@@ -194,7 +194,7 @@ PLATFORMS ?= linux/arm64,linux/amd64,linux/s390x,linux/ppc64le
 - Docker/Docker Buildx
 - Kubernetes 集群
 - Helm 3
-- Go 1.21+
+- Go 1.25+
 
 ## 📦 发布物
 
