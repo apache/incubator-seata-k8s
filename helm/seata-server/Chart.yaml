@@ -17,7 +17,7 @@
 
 apiVersion: v2
 name: seata-server
-description: A Helm chart for deploying Apache Seata Server on Kubernetes
+description: A Helm chart for deploying Apache Seata (incubating) on Kubernetes
 type: application
 version: 1.0.0
 appVersion: "2.0.0"
@@ -26,7 +26,7 @@ appVersion: "2.0.0"
 home: https://seata.apache.org/
 sources:
   - https://github.com/apache/incubator-seata-k8s
-  - https://github.com/seata/seata
+  - https://github.com/apache/incubator-seata
 maintainers:
   - name: Seata Community
     email: dev@seata.apache.org
@@ -37,11 +37,12 @@ keywords:
 categories:
   - Database
   - Middleware
-license: Apache-2.0
+annotations:
+  artifacthub.io/license: Apache-2.0
 
 # Chart dependencies
 dependencies: []
 
 # Icon URL (optional)
-icon: https://avatars.githubusercontent.com/u/63743798?s=200&v=4
+icon: https://seata.apache.org/img/seata_logo.png
 
